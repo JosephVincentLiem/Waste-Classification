@@ -1,0 +1,22 @@
+Pada folder ini terdapat 3 komponen utama:
+- ipynb untuk training model
+- ipynb untuk evaluasi model
+- file sisanya bagian dari streamlit
+
+Untuk file ipynb training, cukup di run saja. pastikan python interpreter/environment sudah terinstall semua library atau jika ingin lebih mudah dapat dijalankan di google colab. 
+
+File ipynb evaluasi sama saja, hanya perlu memastikan model yang telah didownload dari ipynb training dapat diakses dan diload
+
+-----------------------------------------------------------------------------
+
+Untuk menjalankan app secara manual, buka folder ini di vscode, pilih python interpreter/environment dan install library yang diperlukan (dapat dilihat di requirements.txt). Lalu, pilih new terminal dan jalankan 'streamlit run main.py' maka app akan otomatis terbuka pada local host dibrowser.
+
+Karena app ini sudah dideploy, maka dapat juga diakses langsung melalui link:
+https://aol-machinelearning.streamlit.app/
+
+Jika app sudah terload di browser, maka tekan continue pada welcome page agar page berubah ke detect image page. Lalu, pilih ingin untuk mengunggah gambar atau menangkap gambar menggunakan kamera untuk nantinya gambar ersebut diklasifikasi. Terdapat juga tombol reset untuk mengembalikan ke kondisi awal untuk memilih ingin mengunggah gambar atau menggunakan kamera.
+
+Lain-lain:
+link dataset from kaggle: https://www.kaggle.com/datasets/techsash/waste-classification-data
+The model.tflite file used can be taken from Huggingface with the link: https://huggingface.co/migz117/Waste-VGG16/tree/main
+Link code streamlit (GitHub): https://github.com/Mis-291205/AoL-MachineLearning 
